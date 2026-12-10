@@ -31,7 +31,7 @@ nav a.on{background:var(--red);color:#fff}
 .issue span{border:2px solid rgba(255,255,255,.85);border-radius:99px;padding:5px 22px;font-weight:700;font-size:18px;line-height:1.4}
 .video{margin-top:36px;aspect-ratio:16/9;border-radius:var(--r);background:rgba(0,0,0,.28);display:grid;place-items:center;text-align:center;font-size:14px;border:2px dashed rgba(255,255,255,.5)}
 .vid{position:relative;display:block;margin-top:36px;border-radius:var(--r);overflow:hidden;box-shadow:0 12px 36px rgba(60,0,0,.35)}.vid img{display:block;width:100%;height:auto}.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;width:78px;height:78px;font-size:30px;box-shadow:0 6px 24px rgba(0,0,0,.3)}
-.vid-note{text-align:center;font-size:14px;margin-top:10px;opacity:.9}
+.vid-note{text-align:center;font-size:19px;font-weight:500;margin-top:10px;opacity:.9}
 .play{width:68px;height:68px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font-size:26px;margin:0 auto 10px;text-decoration:none}
 /* route */
 main{position:relative}
@@ -46,6 +46,7 @@ p.lead{color:var(--muted);max-width:62ch;margin-top:14px}
 .ph{border:2px dashed var(--line);border-radius:var(--r);background:#fff;display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:16px}
 .btn{display:inline-block;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:99px;margin-top:22px}
 .btn.alt{background:#fff;color:var(--red)}
+.btn.navy{background:var(--navy);color:#fff;margin-top:26px}
 .btn.ghost{background:transparent;color:var(--amber);border:2px solid var(--amber);padding:11px 24px}
 /* thanh tiêu đề */
 .bar{color:#fff;padding:20px 0;font-weight:900;font-size:clamp(30px,6.5vw,56px);line-height:1.1;letter-spacing:-1px;box-shadow:0 4px 0 rgba(0,0,0,.08)}
@@ -146,7 +147,7 @@ footer{background:linear-gradient(135deg,var(--red),var(--orange));color:#fff;pa
   <p class="lead">Thay vì chỉ hỏi AI “Tôi nên làm gì?”, Anh/Chị hãy thử giao việc trực tiếp cho AI: “Hãy làm việc này giúp tôi!” Đó chính là bước chuyển từ AI hỗ trợ hỏi đáp sang AI có khả năng chủ động thực hiện công việc, hay còn gọi là <b>AI Agent</b>.</p>
   <div class="intro">
     <a href="#agent"><b>Chatbot và AI Agent khác nhau thế nào?</b> Đâu là ranh giới giữa AI chỉ biết trả lời và AI trực tiếp thực hiện nhiệm vụ?</a>
-    <a href="#kha-nang"><b>Điều gì giúp AI Agent tự làm việc?</b> Khám phá 3 khả năng cốt lõi của người trợ lý AI này.</a>
+    
     <a href="#minigame"><b>Anh/Chị đang hỏi AI hay đã biết giao việc cho AI?</b> Thử tài phân biệt Chatbot và AI Agent qua minigame với 3 tình huống thực tế.</a>
   </div>
 
@@ -158,21 +159,14 @@ footer{background:linear-gradient(135deg,var(--red),var(--orange));color:#fff;pa
     <span class="tag">Trợ lý hỏi đáp</span>
     <h3>Bạn hỏi, AI trả lời</h3>
     <ul><li>Gợi ý nội dung, tóm tắt, giải thích khi bạn đặt câu hỏi.</li><li>Bạn vẫn là người thực hiện các bước tiếp theo.</li><li>Ví dụ: nhờ AI soạn email, rồi tự tay gửi.</li></ul>
-    <span class="draft">Nháp, cần đối chiếu nội dung gốc</span>
   </div>
   <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
     <span class="tag">Trợ lý thực hiện nhiệm vụ</span>
     <h3>Bạn giao việc, AI tự làm</h3>
     <ul><li>Nhận mục tiêu, tự chia bước và thực hiện.</li><li>Kết nối với công cụ, dữ liệu để hành động.</li><li>Ví dụ: sắp xếp cuộc họp dựa trên lịch của mọi người.</li></ul>
-    <span class="draft">Nháp, cần đối chiếu nội dung gốc</span>
   </div>
 
-  <h3 id="kha-nang" style="margin-top:48px">Giải mã AI Agent: 3 khả năng giúp AI tự thực hiện công việc <span class="draft">Cần bổ sung nội dung chính thức</span></h3>
-  <div class="cards">
-    <div class="card"><div class="ic">🧭</div><h3>Hiểu mục tiêu</h3><p>[Khả năng 1: mô tả ngắn]</p></div>
-    <div class="card"><div class="ic">🔌</div><h3>Kết nối công cụ</h3><p>[Khả năng 2: mô tả ngắn]</p></div>
-    <div class="card"><div class="ic">⚙️</div><h3>Tự thực hiện</h3><p>[Khả năng 3: mô tả ngắn]</p></div>
-  </div>
+  <a class="btn navy" href="https://tram-ai-7.vercel.app/" target="_blank" rel="noopener">Tìm hiểu thêm →</a>
 
   <div class="game" id="minigame">
     <div><h3 style="font-size:24px">Minigame: thử tài phân biệt Chatbot và AI Agent</h3><p style="margin-top:6px">3 tình huống thực tế. Anh/Chị đã sẵn sàng giao việc cho AI chưa?</p><a class="btn alt" href="https://tram-ai-7.vercel.app/" target="_blank" rel="noopener">🎮 Chơi ngay</a></div>
